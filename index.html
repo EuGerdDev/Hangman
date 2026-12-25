@@ -4,14 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Galgenmänchen</title>
+    <link rel="icon" type="image/jpg" href="assets/images/logo-icon-tab.jpg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <select name="" id="interface-option-select">
+        <option value="Smartphone">Smartphone</option>
+        <option value="PC">PC</option>
+    </select>
     <span id="fails"></span>
+    <div id="streak-container">
+        <span id="letter_streak"></span>
+        <span id="word_streak"></span>
+    </div>
     <div id="word-letter-container"></div>
     <div id="letterOptionContainer"></div>
     <div id="wrongLetterContainer"></div>
-    <button onclick="selectWord()">Nächstes Wort</button>
+    <button id="nextWord" onclick="selectWord()">Nächstes Wort</button>
 
     <script src="scripts/words.js"></script>
     <script src="scripts/letters.js"></script>
